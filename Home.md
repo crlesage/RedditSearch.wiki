@@ -1,6 +1,6 @@
 Welcome to the RedditSearch wiki!
 
-Reddit Search App
+# Reddit Search App
 
 This is an Android App that allows users to freely search reddit via an App.
 
@@ -10,7 +10,7 @@ This is an Android App that allows users to freely search reddit via an App.
 -extend this to allow users to have their saved posts viewed separately 
 -Sharing posts to friends (maybe)
 
-# Better UI 
+### Better UI 
 -New color scheme 
 -New icon 
 -New display layout 
